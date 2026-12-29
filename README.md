@@ -3,7 +3,7 @@
 **Full Stack Software Engineer**  
 TypeScript · Node.js · React · React Native
 
-Software engineer with nearly 5 years of professional experience building web and mobile applications, scalable backend services, and enterprise integrations.
+Software engineer with nearly 6 years of professional experience building web and mobile applications, scalable backend services, and enterprise integrations.
 
 Based in Türkiye · Open to international opportunities
 
